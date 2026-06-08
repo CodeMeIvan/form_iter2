@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reiseanfrage – Modellformular</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="landing-page">
+  <!--Fiktives Reisebüro-->
+  <div class="page-shell">
+    <header class="hero">
+      <nav class="topbar">
+        <div class="logo">Soluna Reisen</div>
+        <ul class="nav-links">
+          <li><a href="#">Reiseziele</a></li>
+          <li><a href="#">Angebote</a></li>
+          <li><a href="#">Service</a></li>
+          <li><a href="#">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="eyebrow">Individuelle Traumreisen</p>
+          <h1>Finde die passende Reise für deinen nächsten Urlaub</h1>
+          <p class="hero-copy">
+            Entdecke ausgewählte Destinationen, flexible Reisedaten und passende
+            Angebote für Paare, Familien und Gruppen.
+          </p>
+
+          <div class="hero-badges">
+            <span>Persönliche Beratung</span>
+            <span>Familienfreundliche Angebote</span>
+            <span>Flexible Reisedaten</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="landing-content">
+      <section class="info-grid">
+        <article class="info-card">
+          <h2>Beliebte Reiseziele</h2>
+          <p>Mallorca, Kreta, Antalya und Dubai zählen aktuell zu den meistgefragten Destinationen.</p>
+        </article>
+
+        <article class="info-card">
+          <h2>Familienreisen</h2>
+          <p>Für Familien stehen flexible Unterbringungsoptionen und altersabhängige Leistungen zur Verfügung.</p>
+        </article>
+
+        <article class="info-card">
+          <h2>Individuelle Beratung</h2>
+          <p>Erhalte passende Angebote auf Basis deiner Reisedaten und deiner gewünschten Verpflegung.</p>
+        </article>
+      </section>
+    </main>
+  </div>
+<!--Formular-->
+  <div class="modal-overlay">
+    <main class="modal-card">
+      <div class="progress-wrapper">
+      <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+      </div>
+      <h1>Reiseanfrage</h1>
+
+      <form id="testForm" novalidate>
+        <section>
+          <h2>Kontaktdaten</h2>
+
+          <label for="fullName">Name</label>
+          <input type="text" id="fullName" name="fullName" required>
+        <div class="contact-group">
+          <div class="context-hint" id="contactHint">
+            ⓘ Für die Kontaktaufnahme genügt E-Mail oder Telefon.
+          </div>
+          <label for="email">E-Mail</label>
+          <input type="email" id="email" name="email">
+
+          <label for="phone">Telefon</label>
+          <input type="tel" id="phone" name="phone">
+          </div>
+        </section>
+
+        <section>
+          <h2>Reisedaten</h2>
+
+          <label for="destination">Reiseziel</label>
+          <input type="text" id="destination" name="destination" required>
+
+          <label for="travelStart">Reisebeginn</label>
+          <input type="date" id="travelStart" name="travelStart" required>
+
+          <label for="travelEnd">Reiseende</label>
+          <input type="date" id="travelEnd" name="travelEnd" required>
+
+          <label for="catering">Verpflegung</label>
+          <select id="catering" name="catering" required>
+            <option value="">Bitte wählen</option>
+            <option value="breakfast">Frühstück</option>
+            <option value="half-board">Halbpension</option>
+            <option value="full-board">Vollpension</option>
+            <option value="all-inclusive">All Inclusive</option>
+          </select>
+        </section>
+
+        <section>
+          <h2>Reisegruppe</h2>
+
+          <label for="adults">Anzahl Erwachsene</label>
+          <select id="adults" name="adults" required>
+            <option value="1">1</option>
+            <option value="2" selected>2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+          </select>
+
+          <label for="children">Anzahl Kinder</label>
+          <select id="children" name="children" required>
+            <option value="0" selected>0</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+          </select>
+        </section>
+
+        <section id="childrenSection" class="animated-children-section">
+          <h2>Kinder</h2>
+          <div id="childrenHint" class="context-hint">
+          ⓘ Altersangaben können den Reisepreis beeinflussen.
+          </div>
+          <div class="child-age-group">
+            <label for="childAge1">Alter Kind 1</label>
+            <select id="childAge1" name="childAge1">
+              <option value="">Bitte wählen</option>
+              <option value="0">0</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+              <option value="10">10</option>
+              <option value="11">11</option>
+              <option value="12">12</option>
+              <option value="13">13</option>
+              <option value="14">14</option>
+              <option value="15">15</option>
+              <option value="16">16</option>
+              <option value="17">17</option>
+            </select>
+          </div>
+
+          <div class="child-age-group">
+            <label for="childAge2">Alter Kind 2</label>
+            <select id="childAge2" name="childAge2">
+              <option value="">Bitte wählen</option>
+              <option value="0">0</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+              <option value="10">10</option>
+              <option value="11">11</option>
+              <option value="12">12</option>
+              <option value="13">13</option>
+              <option value="14">14</option>
+              <option value="15">15</option>
+              <option value="16">16</option>
+              <option value="17">17</option>
+            </select>
+          </div>
+
+          <div class="child-age-group">
+            <label for="childAge3">Alter Kind 3</label>
+            <select id="childAge3" name="childAge3">
+              <option value="">Bitte wählen</option>
+              <option value="0">0</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+              <option value="10">10</option>
+              <option value="11">11</option>
+              <option value="12">12</option>
+              <option value="13">13</option>
+              <option value="14">14</option>
+              <option value="15">15</option>
+              <option value="16">16</option>
+              <option value="17">17</option>
+            </select>
+          </div>
+
+          <div class="child-age-group">
+            <label for="childAge4">Alter Kind 4</label>
+            <select id="childAge4" name="childAge4">
+              <option value="">Bitte wählen</option>
+              <option value="0">0</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+              <option value="10">10</option>
+              <option value="11">11</option>
+              <option value="12">12</option>
+              <option value="13">13</option>
+              <option value="14">14</option>
+              <option value="15">15</option>
+              <option value="16">16</option>
+              <option value="17">17</option>
+            </select>
+          </div>
+        </section>
+
+        <section>
+          <h2>Zusätzliche Angaben</h2>
+
+          <label for="message">Nachricht</label>
+          <textarea id="message" name="message" rows="5"></textarea>
+        </section>
+
+        <div class="form-actions">
+          <button type="submit">Anfrage senden</button>
+          <button type="button" onclick="cancelTest()">Abbrechen</button>
+        </div>
+      </form>
+    </main>
+  </div>
+
+  <script src="tracker.js"></script>
+  <script src="referenz.js"></script>
+  <script src="modell_iteration2.js"></script>
+  <script>
+    setupTracking("testForm");
+    setupReferenceForm();
+    setupModelIteration2();
+  </script>
+</body>
+</html>

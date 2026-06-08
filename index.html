@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Formulartest</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <main class="container">
+            <!--Einführungstext-->
+            <h1>Usability-Test: Animiertes Feedback</h1>
+            <p>In diesem Test werden zwei Formularvarianten verglichen: ein Referenzformular und ein Formular mit optimierten Gestaltungselementen.</p>
+            <h3>Szenario</h3>
+            <p>Sie haben ein Angebot bei einem Reiseveranstalter entdeckt und möchten diesen darauf hin kontaktieren. Nach dem Klick auf den "Kontaktieren"-Button erscheint ein Formular.</p>
+            <p>Zu diesen Zweck werden objektive Daten erfasst.</p>
+            <h2>Hinweis: Personenbezogene Daten werden nicht aufgezeichnet.</h2>
+
+            <!--Startbereich-->
+            <label for="participantId">Deine Teilnehmernummer</label>
+            <input type="text" id="participantId" placeholder="z. B. P3" required>
+            <div class="button-group">
+                <button id="startReferenz">Referenz-Formular starten</button>
+                <button id="startModell">Formular mit Gestaltungsmodell starten</button>
+            </div>
+        </main>
+
+        <script src="tracker.js"></script>
+        
+        <script>
+            document.getElementById("startReferenz").addEventListener("click", () => {startTest("referenz")});
+            document.getElementById("startModell").addEventListener("click", () => {startTest("modell")});
+        </script>
+    </body>
+</html>
